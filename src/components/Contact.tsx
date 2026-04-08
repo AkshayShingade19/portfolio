@@ -6,75 +6,62 @@ const Contact = () => {
     <div className="contact-section section-container" id="contact">
       <div className="contact-container">
         <h3>Contact</h3>
+
         <div className="contact-flex">
+
+          {/* Contact Info */}
           <div className="contact-box">
-            <h4>Connect</h4>
+            <h4>Get in Touch</h4>
             <p>
-              <a
-                href="https://www.linkedin.com/in/akashrmalhotra/"
-                target="_blank"
-                rel="noreferrer"
-                data-cursor="disable"
-              >
-                LinkedIn — akashrmalhotra
-              </a>
+              📞 8600740507
             </p>
+            <p>
+              📧 akshaykumar200219@gmail.com
+            </p>
+
             <h4>Education</h4>
             <p>
-              PGPWE (MBA), Indian Institute of Management, Lucknow — 2021–2023
+              MSc Computer Science — Savitribai Phule Pune University
             </p>
             <p>
-              B.Tech Computer Science, Manav Rachna Educational Institutions —
-              2009–2013
+              BSc Computer Science
             </p>
           </div>
+
+          {/* Social Links */}
           <div className="contact-box">
             <h4>Social</h4>
+
             <a
-              href="https://github.com/akashrmalhotra"
+              href="https://github.com/AkshayShingade19"
               target="_blank"
               rel="noreferrer"
-              data-cursor="disable"
               className="contact-social"
             >
               GitHub <MdArrowOutward />
             </a>
+
             <a
-              href="https://www.linkedin.com/in/akashrmalhotra/"
+              href="https://www.linkedin.com/in/akshay-shingade-2317192b5"
               target="_blank"
               rel="noreferrer"
-              data-cursor="disable"
               className="contact-social"
             >
               LinkedIn <MdArrowOutward />
             </a>
-            <a
-              href="https://www.youtube.com/@Leftbraincoder"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              YouTube <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.instagram.com/leftbraincoder/"
-              target="_blank"
-              rel="noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Instagram <MdArrowOutward />
-            </a>
+
           </div>
+
+          {/* Footer */}
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Akash Malhotra</span>
+              Designed and Developed <br /> by <span>Akshay Shingade</span>
             </h2>
             <h5>
               <MdCopyright /> 2026
             </h5>
           </div>
+
         </div>
       </div>
     </div>
